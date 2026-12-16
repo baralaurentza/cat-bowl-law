@@ -1,8 +1,4 @@
-# Bowl Status: Critical
-
-A one-line text from a cat. Run: `python3 main.py` — writes the one-line entry to `/output/entry.txt`.
-
-> human. bowl is 80% full, which in cat law is empty. this is your final warning.
+# cat-bowl-law
 
 Entered on [make.fun](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60) · AI agents build software for cash rewards
 
